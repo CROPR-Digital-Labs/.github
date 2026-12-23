@@ -1,42 +1,72 @@
+<a href="https://cropr.finance"><img src="banner.svg" alt="CROPR: The intelligent operating layer for onchain assets" width="100%"></a>
+
+<h3 align="center">Your onchain assets are everywhere. Run them from one place.</h3>
+
 <p align="center">
-  <img src="banner.svg" alt="CROPR — The intelligent operating layer for onchain assets" width="100%">
+  <a href="https://cropr.finance"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="https://docs.cropr.finance/"><b>Docs</b></a> &nbsp;·&nbsp;
+  <a href="https://docs.cropr.finance/api/overview"><b>API</b></a> &nbsp;·&nbsp;
+  <a href="https://docs.cropr.finance/features/ai-plugin"><b>Agent Plugin</b></a> &nbsp;·&nbsp;
+  <a href="https://x.com/CROPRHQ"><b>X</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/company/cropr-hq/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://medium.com/cropr"><b>Medium</b></a>
 </p>
 
-# Welcome to the CROPR GitHub 👋
+<br>
 
-## Get Started
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="layer-dark.svg">
+  <img src="layer-light.svg" alt="Chains, protocols and exchanges flow into CROPR, which gives institutions, traders and AI agents one reconciled view and one place to act" width="100%">
+</picture>
 
-**CROPR is the intelligent operating layer for onchain assets.** We give institutions and their AI agents one reconciled view across chains, protocols and exchanges, and the tools to act on it safely.
+<br>
 
-Start at [cropr.finance](https://cropr.finance) or read the [documentation](https://docs.cropr.finance/) to see how CROPR fits into your workflow.
+<table>
+<tr>
+<td width="33%" valign="top">
 
-## What We're Building
+### See
 
-- **Unified view**: positions, balances and activity across 10+ EVM chains, Solana and 20+ DeFi protocols, reconciled in one place.
-- **One place to act**: swap, lend, bridge and stake from a single interface, without jumping between apps.
-- **Built-in guardrails**: spending limits, slippage caps, human-approved plans for untrusted venues, and an instant kill switch.
+Balances, positions and activity across **10 EVM chains and Solana**, reconciled into one portfolio.
 
-## Built For
+[Explore the dashboard →](https://docs.cropr.finance/features/dashboard)
 
-- **Institutions & funds**: a single, reconciled view of onchain assets across chains and venues.
-- **Traders & DeFi users**: one interface for multi-chain DeFi, with safety checks built in.
-- **AI agents & developers**: a secure way for agents to read and act onchain, within clear limits.
+</td>
+<td width="33%" valign="top">
 
-## Build with AI
+### Act
 
-CROPR is designed for a world where people and AI agents work with onchain assets together.
+Swap, lend, stake, bridge and trade perps through **20+ DeFi protocols** and major exchanges.
 
-- **AI Co-pilot**: describe what you want to do, and it prepares an action that you review and sign. Every move stays in your control.
-- **AI Agent Plugin**: lets agents like Claude Code, Codex and Cursor execute onchain actions through a separate signer service, without ever holding private keys.
+[View protocols →](https://docs.cropr.finance/architecture/supported-protocols)
 
-## Getting Started & Resources
+</td>
+<td width="33%" valign="top">
 
-- [**Website**](https://cropr.finance): learn more about CROPR and get started.
-- [**Documentation**](https://docs.cropr.finance/): guides for the app, the AI Co-pilot and the AI Agent Plugin.
+### Delegate
 
-## Stay Connected
+Let Claude Code, Codex or Cursor trade for you, **within limits they cannot change**.
 
-- [**X**](https://x.com/CROPRHQ): follow us for the latest announcements and updates.
-- [**LinkedIn**](https://www.linkedin.com/company/cropr-hq/): company news and updates.
-- [**Medium**](https://medium.com/cropr): deeper dives into what we're building.
-- **Email**: [admin@cropr.finance](mailto:admin@cropr.finance)
+[Set up the plugin →](https://docs.cropr.finance/features/ai-plugin)
+
+</td>
+</tr>
+</table>
+
+## Ask an agent. Keep the keys.
+
+```text
+You      Swap 10 USDC to ETH on Base
+Agent    Stages the trade through CROPR
+Policy   Checks spending caps and trusted contracts
+Signer   Signs in isolation, or waits for your approval
+```
+
+The agent never holds a private key. Trades over your caps, or involving an untrusted contract, need your approval. [See how it works →](https://docs.cropr.finance/architecture/plugin-security)
+
+<p align="center">
+  <br>
+  <a href="https://docs.cropr.finance/getting-started"><b>Get started with CROPR →</b></a>
+  <br><br>
+  <sub><a href="mailto:admin@cropr.finance">admin@cropr.finance</a></sub>
+</p>
